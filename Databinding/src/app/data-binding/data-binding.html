@@ -1,0 +1,20 @@
+<p>data-binding works!</p>
+<h1>this is the form</h1>
+<hr>
+<h2>Interpolation</h2>
+<p>My name is : {{ name }}</p>
+<hr>
+<h1>Property Binding</h1>
+<br>
+<button [disabled]="isDisabled">Submit</button>
+<hr>
+<h1>Event Binding</h1><br>
+<button (click)="enablebutton()">
+enable submit button
+    </button>
+<hr>
+<h2>two way binding</h2>
+<input type="text" [(ngModel)]="username" placeholder="Enter your name">
+<p> Your Typed : {{username}}</p>
+<button (click)="showalert()">showalert</button>
+<hr>
